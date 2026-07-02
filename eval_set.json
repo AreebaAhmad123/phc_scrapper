@@ -1,92 +1,177 @@
 [
   {
     "id": "EVAL_001",
-    "query": "What is the decision status of Test Case 2?",
-    "expected_case_id": "TEST_CASE_002",
-    "expected_answer_keyword": "Dummy PDF file"
+    "query": "2026 PHC 153",
+    "type": "Exact citation",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_002",
-    "query": "Who is the petitioner in the case against the Province of KP regarding fundamental rights?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Muhammad Ali"
+    "query": "2025 PHC 89",
+    "type": "Exact citation",
+    "expected_case_id": "PHC_2025_89",
+    "is_relevant": true
   },
   {
     "id": "EVAL_003",
-    "query": "What was the final decision in State vs John Doe?",
-    "expected_case_id": "TEST_CASE_001",
-    "expected_answer_keyword": "State vs John Doe"
+    "query": "W.P. 1234/2025",
+    "type": "Case file number",
+    "expected_case_id": "PHC_2025_1234",
+    "is_relevant": true
   },
   {
     "id": "EVAL_004",
-    "query": "Which legal constitutional section or article is involved in the Peshawar High Court case 2026 PHC 153?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Article 199"
+    "query": "Crl.A. 89/2024",
+    "type": "Case file number",
+    "expected_case_id": "PHC_2024_89",
+    "is_relevant": true
   },
   {
     "id": "EVAL_005",
-    "query": "Identify the author judge name for the judgment involving case ID TEST_CASE_002.",
-    "expected_case_id": "TEST_CASE_002",
-    "expected_answer_keyword": "State vs ogoe"
+    "query": "recent cases by Mr. Justice Sajid Mehmood",
+    "type": "Judge reference",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_006",
-    "query": "What is the citation journal identifier used for Peshawar High Court judgments?",
-    "expected_case_id": "GLOBAL_METADATA",
-    "expected_answer_keyword": "PHC"
+    "query": "judgments authored by Mr. Justice Sajid Mehmood",
+    "type": "Judge reference",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_007",
-    "query": "Who represented the petitioner as an advocate in the constitutional petition 153?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Mr. X ASC"
+    "query": "Muhammad Ali vs Province of KP",
+    "type": "Case title / party name",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_008",
-    "query": "What are the statutes mentioned in the judgment of Muhammad Ali v. Province of KP?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Constitution of Pakistan"
+    "query": "State vs John Doe",
+    "type": "Case title / party name",
+    "expected_case_id": "PHC_2025_001",
+    "is_relevant": true
   },
   {
     "id": "EVAL_009",
-    "query": "What is the total page count recorded for Test Case 2?",
-    "expected_case_id": "TEST_CASE_002",
-    "expected_answer_keyword": "1 page"
+    "query": "State vs ogoe",
+    "type": "Case title / party name",
+    "expected_case_id": "PHC_2025_002",
+    "is_relevant": true
   },
   {
     "id": "EVAL_010",
-    "query": "What is the disposition type for case number 2026 PHC 153?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Petition allowed"
+    "query": "cases where fundamental rights were violated during police custody",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2025_789",
+    "is_relevant": true
   },
   {
     "id": "EVAL_011",
-    "query": "Which court issued the reported judgment for case file W.P. 1234/2025?",
-    "expected_case_id": "FALLBACK_CASE",
-    "expected_answer_keyword": "Peshawar High Court"
+    "query": "illegal detention and police brutality compensation jurisprudence",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2025_789",
+    "is_relevant": true
   },
   {
     "id": "EVAL_012",
-    "query": "What is the benchmark strength for the division or single bench in 2026 PHC 153?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "1"
+    "query": "habeas corpus actions against unlawful law enforcement holding cells",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2025_789",
+    "is_relevant": true
   },
   {
     "id": "EVAL_013",
-    "query": "What precedent case laws were cited in the 2026 PHC index records?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "PLD 2020 SC 1"
+    "query": "cases on Article 199 of the Constitution",
+    "type": "Statute/section reference",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_014",
-    "query": "What was the decision date or order date for the Muhammad Ali case?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "2026-05-21"
+    "query": "constitutional writ petitions under article 199 parameters",
+    "type": "Statute/section reference",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
   },
   {
     "id": "EVAL_015",
-    "query": "Who is the respondent party in the Peshawar High Court citation 153?",
-    "expected_case_id": "2026 PHC 153",
-    "expected_answer_keyword": "Province of KP"
+    "query": "high court high jurisdiction powers for fundamental rights enforcement",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2026_153",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_016",
+    "query": "precedents dealing with direct statutory violations by dynamic provincial boards",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2026_442",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_017",
+    "query": "termination of civil service contract without structural show cause notice",
+    "type": "Natural-language legal problem",
+    "expected_case_id": "PHC_2026_110",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_018",
+    "query": "Section 426 of Code of Criminal Procedure suspension of sentence rules",
+    "type": "Statute/section reference",
+    "expected_case_id": "PHC_2025_551",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_019",
+    "query": "bail cancellation criteria under section 497 5 crpc jurisprudence",
+    "type": "Statute/section reference",
+    "expected_case_id": "PHC_2025_112",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_020",
+    "query": "arbitration act 1940 section 20 application filing requirements",
+    "type": "Statute/section reference",
+    "expected_case_id": "PHC_2024_330",
+    "is_relevant": true
+  },
+  {
+    "id": "EVAL_021",
+    "query": "what's the weather today?",
+    "type": "Irrelevant / off-domain",
+    "expected_case_id": "REFUSE",
+    "is_relevant": false
+  },
+  {
+    "id": "EVAL_022",
+    "query": "how do I bake a chocolate sponge cake?",
+    "type": "Irrelevant / off-domain",
+    "expected_case_id": "REFUSE",
+    "is_relevant": false
+  },
+  {
+    "id": "EVAL_023",
+    "query": "write a python script to reverse a linked list natively",
+    "type": "Irrelevant / off-domain",
+    "expected_case_id": "REFUSE",
+    "is_relevant": false
+  },
+  {
+    "id": "EVAL_024",
+    "query": "who won the cricket world cup tournament in 1992?",
+    "type": "Irrelevant / off-domain",
+    "expected_case_id": "REFUSE",
+    "is_relevant": false
+  },
+  {
+    "id": "EVAL_025",
+    "query": "latest celebrity gossip and Hollywood dynamic relationships updates",
+    "type": "Irrelevant / off-domain",
+    "expected_case_id": "REFUSE",
+    "is_relevant": false
   }
 ]
