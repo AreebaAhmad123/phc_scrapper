@@ -1,0 +1,20 @@
+{
+    "keyword": {
+        "Precision@1": "70.0%",
+        "Precision@5": "80.0%",
+        "MRR": "0.750",
+        "Avg Latency (ms)": "192.2ms"
+    },
+    "semantic": {
+        "Precision@1": "80.0%",
+        "Precision@5": "95.0%",
+        "MRR": "0.860",
+        "Avg Latency (ms)": "206.2ms"
+    },
+    "hybrid": {
+        "Precision@1": "90.0%",
+        "Precision@5": "100.0%",
+        "MRR": "0.950",
+        "Avg Latency (ms)": "297.9ms"
+    }
+}
